@@ -1,10 +1,5 @@
 {
   "entries": {
-    "UNI/USD": {
-      "qty": 8.18802518,
-      "entry": 9.4014,
-      "buy_fee_usd": 0.23094
-    },
     "ADA/USD": {
       "qty": 557.20816795,
       "entry": 0.246409,
@@ -14,11 +9,6 @@
       "qty": 0.22552298,
       "entry": 264.27,
       "buy_fee_usd": 0.238396
-    },
-    "CRV/USD": {
-      "qty": 456.05673125,
-      "entry": 0.38224,
-      "buy_fee_usd": 0.52297
     }
   },
   "notified_trade_ids": [
@@ -96,8 +86,9 @@
     "TQY4MA-MKXVY-I7CYGV",
     "TKUUNP-JUQNY-2EUKEW",
     "TOECTT-DOSVT-Q3HBHB",
-    "T6MIE3-IZA3P-GZ3XMJ"
+    "T6MIE3-IZA3P-GZ3XMJ",
+    "T3QPJM-XCDPQ-WLF7ZX"
   ],
-  "cumulative_kraken_fees_usd": 17.191173322999997,
-  "updated_at": "2026-12-04T18:51:14.182479+00:00"
+  "cumulative_kraken_fees_usd": 17.461103322999996,
+  "updated_at": "2026-12-05T01:40:05.383024+00:00"
 }
