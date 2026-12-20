@@ -1,7 +1,7 @@
 {
   "entries": {
     "ADA/USD": {
-      "qty": 557.57264403,
+      "qty": 557.74506036,
       "entry": 0.246409,
       "buy_fee_usd": 0.410843
     },
@@ -91,5 +91,5 @@
     "TGOARO-2R6JW-WMBJDB"
   ],
   "cumulative_kraken_fees_usd": 17.580703322999994,
-  "updated_at": "2026-12-20T07:43:48.723013+00:00"
+  "updated_at": "2026-12-20T14:11:11.666797+00:00"
 }
